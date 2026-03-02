@@ -1,0 +1,76 @@
+h1{
+    text-align: center;
+    margin-bottom:20px ;
+    font-size: 28px;
+}
+body{
+    background-color: rgb(112, 90, 133);
+    color: blanchedalmond;
+    font-family: Arial,sans-serif;
+    margin: 0;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+main{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav{
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+}
+nav a:hover{
+    background-color: rgba(18, 105, 96, 0.666);
+    color: aquamarine;
+
+}
+p {
+    color: beige;
+}
+.login-box{
+    background-color: rgba(163, 120, 202, 0.561);
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    backdrop-filter: blur(10px) ;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+input,textarea{
+    width:100% ;
+    padding:10px ;
+    margin:8px 0 15px 0 ;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+input:focus,textarea:focus{
+    box-shadow: 0 0 5px aquamarine;
+}
+button{
+    width: 100%;    
+    padding: 12px;
+    border: none;
+    border-radius:8px ;
+    background: linear-gradient(45deg, #6c5ce7, #4834d4);
+    color:white ;
+    font-weight:bold ;
+    cursor:pointer ;   
+    transition: 0.3s;
+}
+button:hover{
+    background-color:#5a4bd1 ;
+    transform: scale(1.03);
+}
+@media (max-width:984px){
+    .menu-btn{display: block;
+    }
+    
+}

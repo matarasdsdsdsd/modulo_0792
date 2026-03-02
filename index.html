@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple System</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav id="menu">
+<div class="logo">Simple System</div>
+<div class="menu-toggle" id="menuToggle">☰</div>
+
+<ul id="menu-list">
+<li><a href="#" class="menu-link">Home</a></li>
+<li><a href="#" class="menu-link">Sobre</a></li>
+<li><a href="#" class="menu-link">Serviços</a></li>
+<li><a href="#" class="menu-link">Contato</a></li>
+</ul>
+</nav>
+
+<main>
+<div class="login-box">
+<h2>Login</h2>
+<form id="loginForm">
+<input type="text" placeholder="Usuário" required>
+<input type="password" placeholder="Senha" required>
+<button type="submit">Entrar</button>
+</form>
+</div>
+</main>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+<div class="popup-content">
+<h3>Login realizado!</h3>
+<p>Bem-vindo ao Simple System 🚀</p>
+<button class="close-btn" id="closePopup">Fechar</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

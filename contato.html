@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/ex1.css"
+    <title>Contato</title>
+</head>
+<body>
+    <nav>
+        <a href="#">Home</a> |
+        <a href="#">Sobre</a> |
+        <a href="#">Blog</a> |
+        <a href="#">Contato</a>
+    </nav>
+        <div class="login-box"></div>
+    <h1>Contato</h1>
+    <p>Esta é a página de contato.</p>
+    <form id="meuFormulario">
+        <div>
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome">
+        </div>
+        <br>
+        <div>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email">
+        </div>
+        <br>
+        <div>
+            <label for="mensagem">Mensagem:</label><br>
+            <textarea id="mensagem" name="mensagem"></textarea>
+        </div>
+        <br>
+        <button type="button" onclick="confirmarEnvio()">Enviar</button>
+    </form>
+</div>
+    <script>
+        function confirmarEnvio() {
+            if (confirm("Deseja enviar a mensagem? Clique em OK para confirmar ou Cancelar para desistir.")) {
+                alert("Mensagem enviada com sucesso!");
+                document.getElementById("meuFormulario").reset();
+            } else {
+                alert("Envio cancelado.");
+            }
+        }
+    </script>
+
+    <p><a href="https://www.google.com" target="_blank">Ir para o Google</a></p>
+</body>
+</html>
